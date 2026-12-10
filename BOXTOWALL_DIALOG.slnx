@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BOXTOWALL_DIALOG.vcxproj" Id="241da2ab-4acd-4fe5-b3ab-474c66ac2eb8" />
+</Solution>

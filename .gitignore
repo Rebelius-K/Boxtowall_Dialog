@@ -1,0 +1,9 @@
+.vs/
+x64/
+*.user
+*.pdb
+*.obj
+*.lib
+*.exp
+*.arx
+*.aps
